@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il Tuo Negozio – cartucce originali usate</title>
+<style>
+:root{color-scheme:light dark;--bg:#eef1f6;--card:#fff;--ink:#182033;--mut:#566079;--acc:#2f4bd8;--tag:#ffd84d}
+@media(prefers-color-scheme:dark){:root{--bg:#121826;--card:#1d2538;--ink:#eef1f8;--mut:#aab3c9;--acc:#8ea2ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header,main,footer{max-width:900px;margin:auto;padding:20px}
+h1{font-size:2rem;line-height:1.15;margin:0}
+#giochi{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.gioco{background:var(--card);color:inherit;border:2px solid var(--ink);border-radius:8px 8px 24px 8px;padding:10px;text-align:left;font:inherit;cursor:pointer;display:block;text-decoration:none}
+.gioco h2{font-size:1.1rem;margin:0}
+.foto{aspect-ratio:3/4;display:grid;place-items:center;background:var(--bg);color:var(--mut);overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover}
+.prezzo{background:var(--tag);color:#182033;font-weight:700;padding:0 8px}
+dialog{background:var(--card);color:inherit;border:2px solid var(--ink);border-radius:12px;width:min(92vw,420px)}
+.box{border:2px dashed var(--acc);border-radius:8px;padding:12px;margin:16px 0}
+a{color:var(--acc)}
+button.chiudi{font:inherit;padding:8px 16px}
+footer{color:var(--mut);font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+<h1>Il Tuo Negozio</h1>
+<p>Cartucce originali usate per Nintendo Switch. Tocca un gioco e scrivimi su Discord.</p>
+</header>
+<main><div id="giochi"></div></main>
+<footer>
+<p><strong>Rimborsi:</strong> hai 14 giorni dalla consegna per ripensarci e restituire la cartuccia.</p>
+<p>Negozio indipendente, non affiliato a Nintendo.</p>
+</footer>
+<script>
+// Modifica qui: link Discord e giochi che possiedi
+const discord="https://discord.gg/IL-TUO-INVITO";
+const giochi=[
+ {
+  "titolo": "Super Mario Odyssey",
+  "prezzo": 10,
+  "foto": "1.jpg"
+ },
+ {
+  "titolo": "Super Mario Bros. Wonder",
+  "prezzo": 10,
+  "foto": "2.jpg"
+ },
+ {
+  "titolo": "New Super Mario Bros. U Deluxe",
+  "prezzo": 10,
+  "foto": "3.jpg"
+ },
+ {
+  "titolo": "Mario + Rabbids Kingdom Battle",
+  "prezzo": 10,
+  "foto": "4.jpg"
+ },
+ {
+  "titolo": "Donkey Kong Country: Tropical Freeze",
+  "prezzo": 10,
+  "foto": "5.jpg"
+ },
+ {
+  "titolo": "Kirby Star Allies",
+  "prezzo": 10,
+  "foto": "6.jpg"
+ },
+ {
+  "titolo": "Pokémon Let's Go Pikachu",
+  "prezzo": 10,
+  "foto": "7.jpg"
+ },
+ {
+  "titolo": "Pokémon Let's Go Eevee",
+  "prezzo": 10,
+  "foto": "8.jpg"
+ },
+ {
+  "titolo": "Pokémon Spada",
+  "prezzo": 10,
+  "foto": "9.jpg"
+ },
+ {
+  "titolo": "Pokémon Scudo",
+  "prezzo": 10,
+  "foto": "10.jpg"
+ },
+ {
+  "titolo": "Pokémon Diamante Lucente",
+  "prezzo": 10,
+  "foto": "11.jpg"
+ },
+ {
+  "titolo": "Pokémon Perla Splendente",
+  "prezzo": 10,
+  "foto": "12.jpg"
+ },
+ {
+  "titolo": "Minecraft Dungeons",
+  "prezzo": 10,
+  "foto": "13.jpg"
+ },
+ {
+  "titolo": "Splatoon 2",
+  "prezzo": 10,
+  "foto": "14.jpg"
+ },
+ {
+  "titolo": "Just Dance 2022",
+  "prezzo": 10,
+  "foto": "15.jpg"
+ },
+ {
+  "titolo": "Just Dance 2023",
+  "prezzo": 10,
+  "foto": "16.jpg"
+ },
+ {
+  "titolo": "LEGO Harry Potter Collection",
+  "prezzo": 10,
+  "foto": "17.jpg"
+ },
+ {
+  "titolo": "LEGO Jurassic World",
+  "prezzo": 10,
+  "foto": "18.jpg"
+ },
+ {
+  "titolo": "LEGO Marvel Super Heroes 2",
+  "prezzo": 10,
+  "foto": "19.jpg"
+ },
+ {
+  "titolo": "LEGO City Undercover",
+  "prezzo": 10,
+  "foto": "20.jpg"
+ },
+ {
+  "titolo": "Crash Bandicoot N. Sane Trilogy",
+  "prezzo": 10,
+  "foto": "21.jpg"
+ },
+ {
+  "titolo": "Spyro Reignited Trilogy",
+  "prezzo": 10,
+  "foto": "22.jpg"
+ },
+ {
+  "titolo": "Sonic Mania Plus",
+  "prezzo": 10,
+  "foto": "23.jpg"
+ },
+ {
+  "titolo": "Sonic Forces",
+  "prezzo": 10,
+  "foto": "24.jpg"
+ },
+ {
+  "titolo": "Sonic Superstars",
+  "prezzo": 10,
+  "foto": "25.jpg"
+ },
+ {
+  "titolo": "Rayman Legends Definitive Edition",
+  "prezzo": 10,
+  "foto": "26.jpg"
+ },
+ {
+  "titolo": "FIFA 23 Legacy Edition",
+  "prezzo": 10,
+  "foto": "27.jpg"
+ },
+ {
+  "titolo": "EA Sports FC 24",
+  "prezzo": 10,
+  "foto": "28.jpg"
+ },
+ {
+  "titolo": "NBA 2K23",
+  "prezzo": 10,
+  "foto": "29.jpg"
+ },
+ {
+  "titolo": "Mortal Kombat 11",
+  "prezzo": 10,
+  "foto": "30.jpg"
+ },
+ {
+  "titolo": "Naruto Shippuden Ultimate Ninja Storm 4",
+  "prezzo": 10,
+  "foto": "31.jpg"
+ },
+ {
+  "titolo": "Dragon Ball Xenoverse 2",
+  "prezzo": 10,
+  "foto": "32.jpg"
+ },
+ {
+  "titolo": "One Piece Pirate Warriors 4",
+  "prezzo": 10,
+  "foto": "33.jpg"
+ },
+ {
+  "titolo": "Pokémon Mystery Dungeon DX",
+  "prezzo": 10,
+  "foto": "34.jpg"
+ },
+ {
+  "titolo": "Mario Tennis Aces",
+  "prezzo": 10,
+  "foto": "35.jpg"
+ },
+ {
+  "titolo": "Mario Golf Super Rush",
+  "prezzo": 10,
+  "foto": "36.jpg"
+ },
+ {
+  "titolo": "Super Mario Party",
+  "prezzo": 10,
+  "foto": "37.jpg"
+ },
+ {
+  "titolo": "Captain Toad Treasure Tracker",
+  "prezzo": 10,
+  "foto": "38.jpg"
+ },
+ {
+  "titolo": "Pikmin 3 Deluxe",
+  "prezzo": 10,
+  "foto": "39.jpg"
+ },
+ {
+  "titolo": "Nintendo Switch Sports",
+  "prezzo": 10,
+  "foto": "40.jpg"
+ },
+ {
+  "titolo": "Hyrule Warriors: L'era della calamità",
+  "prezzo": 10,
+  "foto": "41.jpg"
+ },
+ {
+  "titolo": "Mario + Rabbids Sparks of Hope",
+  "prezzo": 10,
+  "foto": "42.jpg"
+ },
+ {
+  "titolo": "Mario Kart 8 Deluxe",
+  "prezzo": 20,
+  "foto": "43.jpg"
+ },
+ {
+  "titolo": "Animal Crossing: New Horizons",
+  "prezzo": 20,
+  "foto": "44.jpg"
+ },
+ {
+  "titolo": "Super Smash Bros. Ultimate",
+  "prezzo": 20,
+  "foto": "45.jpg"
+ },
+ {
+  "titolo": "The Legend of Zelda: Breath of the Wild",
+  "prezzo": 20,
+  "foto": "46.jpg"
+ },
+ {
+  "titolo": "The Legend of Zelda: Tears of the Kingdom",
+  "prezzo": 20,
+  "foto": "47.jpg"
+ },
+ {
+  "titolo": "Luigi's Mansion 3",
+  "prezzo": 15,
+  "foto": "48.jpg"
+ }
+];
+giochi.forEach(g=>{
+ const c=document.createElement("a");
+ c.className="gioco";c.href=discord;c.target="_blank";c.rel="noopener";
+ c.innerHTML=`${g.foto?`<img src="${g.foto}" alt="${g.titolo}" onerror="this.remove()" style="width:100%;aspect-ratio:3/4;object-fit:cover">`:""}<h2>${g.titolo}</h2><span class="prezzo">${g.prezzo} €</span>`;
+ document.getElementById("giochi").append(c);
+});
+</script>
+
+</body>
+</html>
