@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>tutti i backup che vuoi da Alastor NOTA: non mi assumo responsabilità</title>
+<title>La Cartucceria di Alastor</title>
 <style>
 [hidden]{display:none!important}
 :root{color-scheme:light dark;--bg:#eef1f6;--card:#fff;--ink:#182033;--mut:#566079;--acc:#2f4bd8;--tag:#ffd84d}
@@ -38,13 +38,13 @@ footer{color:var(--mut);font-size:.85rem}
 </footer>
 <script>
 // Modifica qui: link Discord e giochi che possiedi
-const discord="https://discord.gg/HN3PcdHj7";
+const discord="https://discord.gg/IL-TUO-INVITO";
 const giochi=[
  {
   "titolo": "Super Mario Odyssey",
   "prezzo": 10,
   "foto": "1.jpg",
-  "descrizione": "Avventura 3D con Mario in giro per regni diversi Usa Cappy per catturare nemici."
+  "descrizione": "Avventura 3D con Mario in giro per regni diversi."
  },
  {
   "titolo": "Super Mario Bros. Wonder",
@@ -63,6 +63,18 @@ const giochi=[
   "prezzo": 10,
   "foto": "4.jpg",
   "descrizione": "Strategia a turni con Mario e i Rabbids."
+ },
+ {
+  "titolo": "Donkey Kong Country: Tropical Freeze",
+  "prezzo": 10,
+  "foto": "5.jpg",
+  "descrizione": "Platform impegnativo tra isole tropicali."
+ },
+ {
+  "titolo": "Kirby Star Allies",
+  "prezzo": 10,
+  "foto": "6.jpg",
+  "descrizione": "Platform allegro con Kirby e i suoi alleati."
  },
  {
   "titolo": "Pokémon Let's Go Pikachu",
@@ -101,135 +113,51 @@ const giochi=[
   "descrizione": "Ritorno nella regione di Sinnoh, versione Perla."
  },
  {
-  "titolo": "Minecraft Dungeons",
-  "prezzo": 10,
-  "foto": "13.jpg",
-  "descrizione": "Azione ed esplorazione di sotterranei."
- },
- {
-  "titolo": "Splatoon 2",
-  "prezzo": 10,
-  "foto": "14.jpg",
-  "descrizione": "Sfide a colpi di inchiostro colorato."
- },
- {
-  "titolo": "LEGO Harry Potter Collection",
-  "prezzo": 10,
-  "foto": "17.jpg",
-  "descrizione": "Raccolta di avventure LEGO a Hogwarts."
- },
- {
-  "titolo": "LEGO Jurassic World",
-  "prezzo": 10,
-  "foto": "18.jpg",
-  "descrizione": "Dinosauri e avventura in versione LEGO."
- },
- {
-  "titolo": "LEGO Marvel Super Heroes 2",
-  "prezzo": 10,
-  "foto": "19.jpg",
-  "descrizione": "Supereroi Marvel in versione LEGO."
- },
- {
-  "titolo": "LEGO City Undercover",
-  "prezzo": 10,
-  "foto": "20.jpg",
-  "descrizione": "Indagini e inseguimenti in una città LEGO."
- },
- {
-  "titolo": "Crash Bandicoot N. Sane Trilogy",
-  "prezzo": 10,
-  "foto": "21.jpg",
-  "descrizione": "Raccolta di tre platform con Crash."
- },
- {
-  "titolo": "Spyro Reignited Trilogy",
-  "prezzo": 10,
-  "foto": "22.jpg",
-  "descrizione": "Raccolta di tre avventure con il drago Spyro."
- },
- {
-  "titolo": "Sonic Mania Plus",
-  "prezzo": 10,
-  "foto": "23.jpg",
-  "descrizione": "Sonic in 2D, in stile classico."
- },
- {
-  "titolo": "Sonic Forces",
-  "prezzo": 10,
-  "foto": "24.jpg",
-  "descrizione": "Corse ad alta velocità con Sonic."
- },
- {
-  "titolo": "Sonic Superstars",
-  "prezzo": 10,
-  "foto": "25.jpg",
-  "descrizione": "Sonic in 2D, da giocare anche con amici."
- },
- {
   "titolo": "Dragon Ball Xenoverse 2",
   "prezzo": 10,
-  "foto": "26.jpg",
+  "foto": "32.jpg",
   "descrizione": "Combattimenti nell'universo di Dragon Ball."
  },
  {
   "titolo": "One Piece Pirate Warriors 4",
   "prezzo": 10,
-  "foto": "27.jpg",
+  "foto": "33.jpg",
   "descrizione": "Azione con la ciurma di One Piece contro folle di nemici."
  },
  {
   "titolo": "Pokémon Mystery Dungeon DX",
   "prezzo": 10,
-  "foto": "28.jpg",
+  "foto": "34.jpg",
   "descrizione": "Esplorazione di labirinti nei panni di un Pokémon."
  },
  {
   "titolo": "Mario Tennis Aces",
   "prezzo": 10,
-  "foto": "29.jpg",
+  "foto": "35.jpg",
   "descrizione": "Tennis arcade con i personaggi di Mario."
  },
  {
   "titolo": "Mario Golf Super Rush",
   "prezzo": 10,
-  "foto": "30.jpg",
+  "foto": "36.jpg",
   "descrizione": "Golf arcade con i personaggi di Mario."
  },
  {
   "titolo": "Super Mario Party",
   "prezzo": 10,
-  "foto": "31.jpg",
+  "foto": "37.jpg",
   "descrizione": "Minigiochi su tabellone, per più giocatori."
- },
- {
-  "titolo": "Pikmin 3 Deluxe",
-  "prezzo": 10,
-  "foto": "32.jpg",
-  "descrizione": "Strategia ed esplorazione con i Pikmin."
- },
- {
-  "titolo": "Hyrule Warriors: L'era della calamità",
-  "prezzo": 10,
-  "foto": "33.jpg",
-  "descrizione": "Azione contro eserciti nel mondo di Zelda."
- },
- {
-  "titolo": "Mario + Rabbids Sparks of Hope",
-  "prezzo": 10,
-  "foto": "34.jpg",
-  "descrizione": "Nuova avventura strategica con Mario e i Rabbids."
  },
  {
   "titolo": "Mario Kart 8 Deluxe",
   "prezzo": 20,
-  "foto": "35.jpg",
+  "foto": "43.jpg",
   "descrizione": "Corse di kart, anche in compagnia."
  },
  {
   "titolo": "Animal Crossing: New Horizons",
   "prezzo": 20,
-  "foto": "36.jpg",
+  "foto": "44.jpg",
   "descrizione": "Vita tranquilla su un'isola da arredare."
  },
  {
@@ -241,19 +169,19 @@ const giochi=[
  {
   "titolo": "The Legend of Zelda: Breath of the Wild",
   "prezzo": 20,
-  "foto": "37.jpg",
+  "foto": "46.jpg",
   "descrizione": "Grande avventura a mondo aperto a Hyrule."
  },
  {
   "titolo": "The Legend of Zelda: Tears of the Kingdom",
   "prezzo": 20,
-  "foto": "38.jpg",
+  "foto": "47.jpg",
   "descrizione": "Esplorazione di Hyrule tra terra e cielo."
  },
  {
   "titolo": "Luigi's Mansion 3",
   "prezzo": 15,
-  "foto": "39.jpg",
+  "foto": "48.jpg",
   "descrizione": "Caccia ai fantasmi in un hotel con Luigi."
  }
 ];
@@ -273,5 +201,84 @@ function mostra(){
 addEventListener("hashchange",mostra);mostra();
 </script>
 
+<style>
+#loader{position:fixed;inset:0;z-index:20;background:#121826;display:grid;place-items:center;transition:opacity .5s}
+#loader.via{opacity:0;pointer-events:none}
+.cubo{width:60px;height:60px;position:relative;transform-style:preserve-3d;animation:gira 5s linear infinite}
+.cubo i{position:absolute;inset:0;border:2px solid #8ea2ff;background:#2f4bd844}
+.cubo i:nth-child(1){transform:translateZ(30px)}.cubo i:nth-child(2){transform:rotateY(180deg) translateZ(30px)}
+.cubo i:nth-child(3){transform:rotateY(90deg) translateZ(30px)}.cubo i:nth-child(4){transform:rotateY(-90deg) translateZ(30px)}
+.cubo i:nth-child(5){transform:rotateX(90deg) translateZ(30px)}.cubo i:nth-child(6){transform:rotateX(-90deg) translateZ(30px)}
+@keyframes gira{to{transform:rotateX(360deg) rotateY(360deg)}}
+header{position:relative}header .cubo{position:absolute;right:24px;top:24px;width:60px}
+header h1,header p{padding-right:90px}
+.gioco{transition:transform .15s}
+#sfondo,#fx{position:fixed;pointer-events:none}
+#sfondo{inset:-40px;z-index:-1;background:radial-gradient(circle at 20% 30%,#2f4bd833 0 90px,transparent 91px),radial-gradient(circle at 80% 70%,#ffd84d33 0 120px,transparent 121px)}
+#fx{inset:0;width:100%;height:100%;z-index:15}
+#audio{position:fixed;right:12px;bottom:12px;z-index:16;font:inherit;padding:8px 12px;border-radius:20px}
+@media(prefers-reduced-motion:reduce){.cubo{animation:none}#fx{display:none}}
+</style>
+<div id="loader"><div class="cubo"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div id="sfondo"></div><canvas id="fx"></canvas><button id="audio">🔊 Suoni</button>
+<script>
+(()=>{
+const q=s=>document.querySelector(s), fermo=matchMedia("(prefers-reduced-motion:reduce)").matches;
+q("header").append(q("#loader .cubo").cloneNode(true));
+setTimeout(()=>q("#loader").classList.add("via"),900);
+let ac,muto=false,ultimo=0;
+function suono(f,d=.06){
+ if(muto||!ac)return;
+ const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime;
+ o.frequency.value=f;v.gain.setValueAtTime(.18,t);v.gain.exponentialRampToValueAtTime(.001,t+d);
+ o.connect(v).connect(ac.destination);o.start(t);o.stop(t+d);
+}
+const sblocca=()=>{ac=ac||new AudioContext();ac.resume()};
+const note=[294,0,440,392,0,349,440,523,0,494,392,0,330,392,294,0];
+let n=0;
+setInterval(()=>{const f=note[n++%note.length];if(f&&ac&&ac.state==="running"&&!document.hidden)suono(f,.2)},230);
+addEventListener("pointerup",sblocca);addEventListener("keydown",sblocca);
+q("#audio").onclick=e=>{muto=!muto;e.target.textContent=muto?"🔇 Muto":"🔊 Suoni"};
+addEventListener("click",()=>{sblocca();suono(660,.12)});
+addEventListener("hashchange",()=>suono(880,.25));
+addEventListener("scroll",()=>{if(Date.now()-ultimo>150){ultimo=Date.now();suono(220,.03)}});
+addEventListener("pointerover",e=>{if(e.target.closest(".gioco"))suono(440)});
+const c=q("#fx"),x=c.getContext("2d");
+const misura=()=>{c.width=innerWidth;c.height=innerHeight};misura();addEventListener("resize",misura);
+const m={x:-999,y:-999},fumo=[],onde=[];
+const punti=Array.from({length:45},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,a:Math.random()-.5,b:Math.random()-.5}));
+function muovi(e){
+ m.x=e.clientX;m.y=e.clientY;
+ if(fermo)return;
+ fumo.push({x:m.x,y:m.y,v:1});if(fumo.length>40)fumo.shift();
+ q("#sfondo").style.transform=`translate(${(innerWidth/2-m.x)/30}px,${(innerHeight/2-m.y)/30}px)`;
+ const g=e.target.closest&&e.target.closest(".gioco");
+ if(g){const r=g.getBoundingClientRect();g.style.transform=`perspective(500px) rotateY(${((m.x-r.left)/r.width-.5)*18}deg) rotateX(${(.5-(m.y-r.top)/r.height)*18}deg)`}
+}
+addEventListener("pointermove",muovi);
+addEventListener("pointerdown",e=>{muovi(e);onde.push({x:e.clientX,y:e.clientY,r:5,v:1})});
+addEventListener("pointerout",e=>{const g=e.target.closest(".gioco");if(g)g.style.transform=""});
+const cerchio=(px,py,r,col)=>{x.beginPath();x.arc(px,py,r,0,7);x.fillStyle=col;x.fill()};
+(function disegna(){
+ x.clearRect(0,0,c.width,c.height);
+ for(const p of punti){
+  const dx=p.x-m.x,dy=p.y-m.y,d=Math.hypot(dx,dy);
+  if(d<90&&d>0){p.x+=dx/d*3;p.y+=dy/d*3}
+  p.x=(p.x+p.a+c.width)%c.width;p.y=(p.y+p.b+c.height)%c.height;
+  cerchio(p.x,p.y,2,"#6f86ff99");
+ }
+ for(const s of fumo){if(s.v<=0)continue;cerchio(s.x,s.y,6+(1-s.v)*24,`rgba(140,160,255,${s.v*.12})`);s.v-=.025;s.y-=.6}
+ for(const o of onde){if(o.v<=0)continue;x.beginPath();x.arc(o.x,o.y,o.r,0,7);x.strokeStyle=`rgba(90,200,255,${o.v})`;x.lineWidth=3;x.stroke();o.r+=4;o.v-=.03}
+ while(onde.length&&onde[0].v<=0)onde.shift();
+ cerchio(m.x,m.y,5,"#ffd84dcc");
+ requestAnimationFrame(disegna);
+})();
+})();
+</script>
+<style>
+.gioco img,#pagina img{animation:galleggia 3s ease-in-out infinite}
+@keyframes galleggia{50%{transform:translateY(-8px) rotate(1.5deg)}}
+@media(prefers-reduced-motion:reduce){.gioco img,#pagina img{animation:none}}
+</style>
 </body>
 </html>
